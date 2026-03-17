@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body style="font-family:Arial;background:#f4f6f9;padding:30px">
+
+<h2>Participants</h2>
+
+<ul>
+
+{% for u in users %}
+
+<li style="background:white;padding:10px;margin:5px;border-radius:6px">
+
+{{u[0]}}
+
+<a href="/delete_participant/{{event_id}}/{{u[1]}}"
+style="color:red;margin-left:10px">
+
+<i class="fa-solid fa-trash"></i>
+
+</a>
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+</body>
+
+</html>

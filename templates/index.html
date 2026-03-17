@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>College Event Management</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+animation:fade 1.5s;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+.card{
+background:white;
+padding:50px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+width:400px;
+}
+
+h1{
+margin-bottom:30px;
+color:#333;
+}
+
+a{
+display:block;
+padding:12px;
+margin:12px 0;
+background:#667eea;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+a:hover{
+transform:scale(1.05);
+background:#5a67d8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1><i class="fa-solid fa-calendar-check"></i> College Events</h1>
+
+<a href="/login"><i class="fa-solid fa-user"></i> Student Login</a>
+
+<a href="/register"><i class="fa-solid fa-user-plus"></i> Student Register</a>
+
+<a href="/admin_login"><i class="fa-solid fa-user-shield"></i> Admin Login</a>
+
+</div>
+
+</body>
+</html>

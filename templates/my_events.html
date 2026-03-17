@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial;background:#f4f6f9;padding:30px">
+
+<h2>My Registered Events</h2>
+
+{% for e in events %}
+
+<div style="background:white;padding:20px;margin-bottom:15px;border-radius:8px">
+
+<h3>{{e[0]}}</h3>
+<p>{{e[1]}}</p>
+<p>Date: {{e[2]}}</p>
+<p>Location: {{e[3]}}</p>
+
+</div>
+
+{% endfor %}
+
+</body>
+</html>
